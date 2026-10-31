@@ -1,6 +1,6 @@
 {
   "id": "53bd3407-20b6-4156-8b3e-d7da5059b3c4",
-  "manifestVersion": 1,
+  "manifestVersion": 15,
   "displayName": "On Hold Macro",
   "vendor": "Darren Henwood",
   "email": "dhenwood@cisco.com",
@@ -20,10 +20,23 @@
     {
       "scope": "spark:xapi_commands",
       "access": "required"
+    },
+    {
+      "scope": "spark-admin:workspaces_read",
+      "access": "required"
+    },
+    {
+      "scope": "spark:xapi_statuses",
+      "access": "required"
     }
   ],
   "xapiAccess": {
-    "status": [],
+    "status": [
+      {
+        "path": "SystemUnit.TouchPanel.Location",
+        "access": "required"
+      }
+    ],
     "commands": [
       {
         "path": "UserInterface.LedControl.Color.Set",
